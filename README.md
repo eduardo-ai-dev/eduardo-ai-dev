@@ -5,7 +5,7 @@ Analista Jr. de Backoffice Cartões no Banco Safra, em São Paulo. Trabalho com 
 Estudo Ciências Econômicas na UNIP e construo projetos pessoais para praticar desenvolvimento e análise de dados.
 
 ## Stack
-Python · SQL · JavaScript/TypeScript · Next.js · React · Tailwind CSS · Cloudflare Workers/D1 · Flask
+Python · SQL · JavaScript/TypeScript · Next.js · React · Tailwind CSS · Cloudflare Workers/D1 · Supabase · Flask
 
 ## Projetos em destaque
 - **[ReadingFlow](https://github.com/eduardo-ai-dev/ReadingFlow)** — biblioteca pessoal digital com catálogo, leitura integrada, anotações e metas (Next.js, React, Cloudflare Workers/D1)
