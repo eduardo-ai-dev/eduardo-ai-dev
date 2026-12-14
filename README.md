@@ -1,16 +1,17 @@
-## Hi there 👋
+# Eduardo Sousa
 
-<!--
-**eduardo-ai-dev/eduardo-ai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista Jr. de Backoffice Cartões no Banco Safra, em São Paulo. Trabalho com chargeback, prevenção a fraudes e automação de rotinas operacionais com Python, SQL e agentes de IA — projetos que hoje economizam cerca de 28 horas por mês da operação.
 
-Here are some ideas to get you started:
+Estudo Ciências Econômicas na UNIP e construo projetos pessoais para praticar desenvolvimento e análise de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Python · SQL · JavaScript/TypeScript · Next.js · React · Tailwind CSS · Cloudflare Workers/D1 · Flask
+
+## Projetos em destaque
+- **[ReadingFlow](https://github.com/eduardo-ai-dev/ReadingFlow)** — biblioteca pessoal digital com catálogo, leitura integrada, anotações e metas (Next.js, React, Cloudflare Workers/D1)
+- **[financeflow](https://github.com/eduardo-ai-dev/financeflow)** — plataforma de finanças pessoais e patrimônio (Next.js, TypeScript, Supabase)
+- **[chatbot_limite_credito](https://github.com/eduardo-ai-dev/chatbot_limite_credito)** — webhook em Flask para cálculo de limite de crédito a partir de idade, salário e score
+- **[classificador-atendimento-hospitalar](https://github.com/eduardo-ai-dev/classificador-atendimento-hospitalar)** — triagem hospitalar em Flask com classificação de prioridade e dashboard
+
+## Contato
+- LinkedIn: https://www.linkedin.com/in/eduardo-sousa1/
